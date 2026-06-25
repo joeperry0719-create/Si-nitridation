@@ -1,0 +1,44 @@
+{
+  "stage": "stage3",
+  "status": "PASS",
+  "summary": {
+    "status": "PASS",
+    "warnings": [
+      "thermal.bed_heat_capacity_J_per_K missing; using assumed 300 J/K.",
+      "thermal.contact_resistance_K_per_W missing; using assumed 0.5 K/W.",
+      "geometry.bed_depth_m missing; using assumed 0.050 m for exposed area.",
+      "gas inlet/chamber temperature uses assumed 25 C for Stage 3."
+    ],
+    "validation_errors": [],
+    "peak_bed_C": 1402.8963179581804,
+    "final_conversion_fraction": 0.9183634956017703,
+    "integrated_reaction_heat_J": 90346.87307579658,
+    "expected_reaction_heat_J": 90346.91703361846,
+    "energy_balance_relative_error": 4.865447911514921e-07,
+    "min_n2_margin_mol_s": 4.299716921018875e-05,
+    "supply_limited_points": 0,
+    "solver_max_step_s": 60.0,
+    "allow_supply_limited_rate": true,
+    "assumptions": {
+      "bed_heat_capacity_J_per_K": 300.0,
+      "contact_resistance_K_per_W": 0.5,
+      "exposed_bed_area_m2": 0.0075,
+      "inlet_gas_temp_C": 25.0
+    }
+  },
+  "timestep_convergence": {
+    "coarse_max_step_s": 60.0,
+    "refined_max_step_s": 30.0,
+    "peak_bed_temperature_abs_diff_C": 0.00016255460923275677,
+    "final_conversion_abs_diff": 4.128523078961166e-10,
+    "passed": true
+  },
+  "artifacts": [
+    "runs/stage3_lumped_example/time_series.csv",
+    "runs/stage3_lumped_example/summary.json",
+    "runs/stage3_lumped_example/run_manifest.json",
+    "runs/stage3_lumped_example/lumped_run_overview.png",
+    "reports/stage3/lumped_run_overview.png",
+    "reports/stage3/validation_status.json"
+  ]
+}

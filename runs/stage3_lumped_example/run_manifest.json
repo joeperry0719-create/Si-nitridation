@@ -1,0 +1,161 @@
+{
+  "model_level": "lumped",
+  "kinetics_mode": "synthetic",
+  "synthetic_kinetics_warning": "Synthetic kinetics are for demonstration, not prediction.",
+  "config": {
+    "experiment": {
+      "pressure_bar": 1.02,
+      "flow_basis": "standard",
+      "flow_reference_temperature_K": 298.15,
+      "flow_reference_pressure_bar": 1.01325,
+      "actual_gas_temperature_K": null,
+      "gas_flow_ml_min": 1000.0,
+      "n2_fraction": 0.75,
+      "ar_fraction": 0.25,
+      "inlet_pipe_diameter_m": 0.01,
+      "outlet_pipe_diameter_m": 0.05
+    },
+    "furnace_schedule": {
+      "initial_C": 25.0,
+      "ramps": [
+        {
+          "rate_C_per_min": 10.0,
+          "target_C": 1000.0
+        },
+        {
+          "rate_C_per_min": 5.0,
+          "target_C": 1400.0
+        }
+      ],
+      "hold_time_min": 600.0,
+      "refractory_temperature_mode": "setpoint"
+    },
+    "geometry": {
+      "bed_width_m": 0.15,
+      "bed_depth_m": null,
+      "bed_height_m": null,
+      "crucible_material": "BN",
+      "refractory_inner_width_m": 0.25
+    },
+    "bed": {
+      "si_mass_g": 10.0,
+      "porosity": 0.85,
+      "particle_diameter_m": null,
+      "initial_conversion": 0.0
+    },
+    "thermal": {
+      "model_level": "lumped",
+      "bed_heat_capacity_J_per_K": null,
+      "effective_k_W_m_K": null,
+      "radiation_emissivity_eff": 0.8,
+      "radiation_view_factor": 0.5,
+      "gas_contact_efficiency": 0.2,
+      "contact_resistance_K_per_W": null
+    },
+    "kinetics": {
+      "mode": "synthetic",
+      "k0_1_s": 100000.0,
+      "activation_energy_J_mol": 250000.0,
+      "n2_order": 1.0,
+      "conversion_order": 1.0,
+      "diffusion_exponent": 1.0,
+      "x_max": 0.92,
+      "conversion_data_path": null,
+      "allow_supply_limited_rate": true
+    },
+    "validation": {
+      "energy_balance_relative_tolerance": 0.001,
+      "n2_balance_relative_tolerance": 0.001,
+      "timestep_peak_temperature_tolerance_C": 1.0,
+      "timestep_final_conversion_tolerance": 0.001,
+      "mesh_peak_temperature_tolerance_C": 1.0,
+      "mesh_final_conversion_tolerance": 0.001
+    },
+    "parameter_sources": {
+      "experiment.pressure_bar": "assumed",
+      "experiment.flow_basis": "assumed",
+      "experiment.flow_reference_temperature_K": "assumed",
+      "experiment.flow_reference_pressure_bar": "assumed",
+      "experiment.actual_gas_temperature_K": "assumed",
+      "experiment.gas_flow_ml_min": "assumed",
+      "experiment.n2_fraction": "assumed",
+      "experiment.ar_fraction": "assumed",
+      "experiment.inlet_pipe_diameter_m": "assumed",
+      "experiment.outlet_pipe_diameter_m": "assumed",
+      "furnace_schedule.initial_C": "assumed",
+      "furnace_schedule.ramps": "assumed",
+      "furnace_schedule.hold_time_min": "assumed",
+      "furnace_schedule.refractory_temperature_mode": "assumed",
+      "geometry.bed_width_m": "assumed",
+      "geometry.bed_depth_m": "assumed",
+      "geometry.bed_height_m": "assumed",
+      "geometry.crucible_material": "assumed",
+      "geometry.refractory_inner_width_m": "assumed",
+      "bed.si_mass_g": "assumed",
+      "bed.porosity": "assumed",
+      "bed.particle_diameter_m": "assumed",
+      "bed.initial_conversion": "assumed",
+      "thermal.model_level": "assumed",
+      "thermal.bed_heat_capacity_J_per_K": "assumed",
+      "thermal.effective_k_W_m_K": "assumed",
+      "thermal.radiation_emissivity_eff": "assumed",
+      "thermal.radiation_view_factor": "assumed",
+      "thermal.gas_contact_efficiency": "assumed",
+      "thermal.contact_resistance_K_per_W": "assumed",
+      "kinetics.mode": "synthetic",
+      "kinetics.k0_1_s": "synthetic",
+      "kinetics.activation_energy_J_mol": "synthetic",
+      "kinetics.n2_order": "synthetic",
+      "kinetics.conversion_order": "synthetic",
+      "kinetics.diffusion_exponent": "synthetic",
+      "kinetics.x_max": "synthetic",
+      "kinetics.conversion_data_path": "synthetic",
+      "kinetics.allow_supply_limited_rate": "assumed",
+      "validation.energy_balance_relative_tolerance": "assumed",
+      "validation.n2_balance_relative_tolerance": "assumed",
+      "validation.timestep_peak_temperature_tolerance_C": "assumed",
+      "validation.timestep_final_conversion_tolerance": "assumed",
+      "validation.mesh_peak_temperature_tolerance_C": "assumed",
+      "validation.mesh_final_conversion_tolerance": "assumed"
+    }
+  },
+  "summary": {
+    "status": "PASS",
+    "warnings": [
+      "thermal.bed_heat_capacity_J_per_K missing; using assumed 300 J/K.",
+      "thermal.contact_resistance_K_per_W missing; using assumed 0.5 K/W.",
+      "geometry.bed_depth_m missing; using assumed 0.050 m for exposed area.",
+      "gas inlet/chamber temperature uses assumed 25 C for Stage 3."
+    ],
+    "validation_errors": [],
+    "peak_bed_C": 1402.8963179581804,
+    "final_conversion_fraction": 0.9183634956017703,
+    "integrated_reaction_heat_J": 90346.87307579658,
+    "expected_reaction_heat_J": 90346.91703361846,
+    "energy_balance_relative_error": 4.865447911514921e-07,
+    "min_n2_margin_mol_s": 4.299716921018875e-05,
+    "supply_limited_points": 0,
+    "solver_max_step_s": 60.0,
+    "allow_supply_limited_rate": true,
+    "assumptions": {
+      "bed_heat_capacity_J_per_K": 300.0,
+      "contact_resistance_K_per_W": 0.5,
+      "exposed_bed_area_m2": 0.0075,
+      "inlet_gas_temp_C": 25.0
+    }
+  },
+  "timestep_convergence": {
+    "coarse_max_step_s": 60.0,
+    "refined_max_step_s": 30.0,
+    "peak_bed_temperature_abs_diff_C": 0.00016255460923275677,
+    "final_conversion_abs_diff": 4.128523078961166e-10,
+    "passed": true
+  },
+  "generated_files": {
+    "config": "config_resolved.json",
+    "time_series": "time_series.csv",
+    "summary": "summary.json",
+    "manifest": "run_manifest.json",
+    "plot": "lumped_run_overview.png"
+  }
+}

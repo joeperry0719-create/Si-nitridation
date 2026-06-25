@@ -1,0 +1,21 @@
+{
+  "stage": "stage2",
+  "status": "PASS",
+  "errors": [],
+  "checks": {
+    "released_heat_J_per_mol_Si": 276300.0,
+    "full_conversion_heat_J": 98378.16666963379,
+    "full_conversion_n2_mol": 0.2373704105914677,
+    "default_n2_supply_mol_s": 0.0005109255565447015,
+    "representative_conversion_rate_1_s": 1e-05,
+    "representative_n2_demand_mol_s": 2.373704105914677e-06,
+    "n2_available_after_contact_efficiency_mol_s": 0.0001021851113089403,
+    "radiation_equal_temperature_W": 0.0,
+    "gas_zero_contact_loss_W": 0.0
+  },
+  "artifacts": [
+    "reports/stage2/physical_kernel_curves.png",
+    "reports/stage2/kernel_summary.md",
+    "reports/stage2/validation_status.json"
+  ]
+}

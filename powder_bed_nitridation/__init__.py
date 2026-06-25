@@ -1,0 +1,51 @@
+"""Config-driven Si powder bed nitridation simulation package."""
+
+from .config import (
+    BedConfig,
+    ExperimentConfig,
+    FurnaceScheduleConfig,
+    GeometryConfig,
+    KineticsConfig,
+    ModelConfig,
+    RampSegment,
+    ThermalConfig,
+    ValidationConfig,
+    default_config,
+    load_config,
+    save_config,
+    validate_config,
+)
+from .reactions import (
+    integrated_reaction_heat_J,
+    n2_consumed_mol,
+    n2_consumption_rate_mol_s,
+    n2_supply_margin_mol_s,
+    reaction_heat_rate_W,
+    released_heat_per_mol_si_J,
+    require_n2_supply_sufficient,
+    si_moles,
+)
+
+__all__ = [
+    "BedConfig",
+    "ExperimentConfig",
+    "FurnaceScheduleConfig",
+    "GeometryConfig",
+    "KineticsConfig",
+    "ModelConfig",
+    "RampSegment",
+    "ThermalConfig",
+    "ValidationConfig",
+    "default_config",
+    "load_config",
+    "save_config",
+    "validate_config",
+    "integrated_reaction_heat_J",
+    "n2_consumed_mol",
+    "n2_consumption_rate_mol_s",
+    "n2_supply_margin_mol_s",
+    "reaction_heat_rate_W",
+    "released_heat_per_mol_si_J",
+    "require_n2_supply_sufficient",
+    "si_moles",
+]

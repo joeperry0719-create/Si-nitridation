@@ -1,0 +1,13 @@
+{
+  "stage": "stage1",
+  "status": "PASS",
+  "errors": [],
+  "artifacts": [
+    "configs/example_lumped.json",
+    "reports/stage1/model_architecture.png",
+    "reports/stage1/parameter_provenance.png",
+    "reports/stage1/parameter_provenance_table.csv",
+    "reports/stage1/parameter_provenance_table.png",
+    "reports/stage1/config_summary.md"
+  ]
+}
