@@ -1,0 +1,161 @@
+source_figure,condition_group,condition,target_C,gas_type,gas_fraction_vol_pct,hold_time_min,conversion_fraction,conversion_percent
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,30.0,0.0,0.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,40.0,0.0,0.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,50.0,0.1,10.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,60.0,0.16,16.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,70.0,0.19,19.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,100.0,0.29,28.999999999999996
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,150.0,0.51,51.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,200.0,0.625,62.5
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,300.0,0.7,70.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,400.0,0.8,80.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,500.0,0.8,80.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1300C,1300.0,N2,75.0,600.0,0.81,81.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,30.0,0.0,0.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,40.0,0.15,15.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,50.0,0.18,18.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,60.0,0.25,25.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,70.0,0.3,30.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,100.0,0.4,40.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,150.0,0.65,65.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,200.0,0.7,70.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,300.0,0.8,80.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,400.0,0.85,85.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,500.0,0.86,86.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1400C,1400.0,N2,75.0,600.0,0.86,86.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,30.0,0.56,56.00000000000001
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,40.0,0.765,76.5
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,50.0,0.8,80.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,60.0,0.835,83.5
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,70.0,0.86,86.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,100.0,0.87,87.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,150.0,0.87,87.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,200.0,0.88,88.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,300.0,0.895,89.5
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,400.0,0.92,92.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,500.0,0.92,92.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1500C,1500.0,N2,75.0,600.0,0.92,92.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,30.0,0.4,40.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,40.0,0.61,61.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,50.0,0.64,64.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,60.0,0.675,67.5
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,70.0,0.7,70.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,100.0,0.71,71.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,150.0,0.75,75.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,200.0,0.855,85.5
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,300.0,0.86,86.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,400.0,0.88,88.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,500.0,0.88,88.0
+Figure 4,"Temperature scan, 75% N2-25% Ar, 3 L/min, 0.2 MPa",1600C,1600.0,N2,75.0,600.0,0.88,88.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,60.0,0.05,5.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,70.0,0.08,8.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,100.0,0.15,15.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,150.0,0.26,26.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,200.0,0.38,38.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,250.0,0.51,51.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,300.0,0.62,62.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,350.0,0.72,72.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,400.0,0.78,78.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,450.0,0.8,80.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,500.0,0.85,85.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,600.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,700.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",35% N2,1400.0,N2,35.0,800.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,60.0,0.2,20.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,70.0,0.23,23.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,100.0,0.33,33.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,150.0,0.49,49.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,200.0,0.55,55.00000000000001
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,250.0,0.65,65.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,300.0,0.67,67.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,350.0,0.78,78.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,400.0,0.84,84.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,450.0,0.87,87.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,500.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,600.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,700.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",55% N2,1400.0,N2,55.0,800.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,60.0,0.32,32.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,70.0,0.38,38.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,100.0,0.56,56.00000000000001
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,150.0,0.7,70.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,200.0,0.72,72.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,250.0,0.78,78.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,300.0,0.79,79.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,350.0,0.86,86.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,400.0,0.88,88.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,450.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,500.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,600.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,700.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",75% N2,1400.0,N2,75.0,800.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,60.0,0.35,35.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,70.0,0.41,41.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,100.0,0.59,59.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,150.0,0.75,75.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,200.0,0.77,77.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,250.0,0.8,80.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,300.0,0.85,85.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,350.0,0.88,88.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,400.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,450.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,500.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,600.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,700.0,0.92,92.0
+Figure 6a,"N2-Ar composition scan, 1400 C, 3 L/min",95% N2,1400.0,N2,95.0,800.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,60.0,0.03,3.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,70.0,0.04,4.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,100.0,0.08,8.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,150.0,0.13,13.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,200.0,0.19,19.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,250.0,0.26,26.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,300.0,0.31,31.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,350.0,0.36,36.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,400.0,0.39,39.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,450.0,0.55,55.00000000000001
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,500.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,600.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,700.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",35% NH3,1400.0,NH3,35.0,800.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,60.0,0.1,10.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,70.0,0.12,12.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,100.0,0.17,17.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,150.0,0.25,25.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,200.0,0.28,28.000000000000004
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,250.0,0.33,33.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,300.0,0.38,38.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,350.0,0.48,48.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,400.0,0.65,65.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,450.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,500.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,600.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,700.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",55% NH3,1400.0,NH3,55.0,800.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,60.0,0.16,16.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,70.0,0.19,19.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,100.0,0.28,28.000000000000004
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,150.0,0.35,35.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,200.0,0.36,36.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,250.0,0.52,52.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,300.0,0.65,65.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,350.0,0.86,86.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,400.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,450.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,500.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,600.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,700.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",75% NH3,1400.0,NH3,75.0,800.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,60.0,0.18,18.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,70.0,0.21,21.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,100.0,0.3,30.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,150.0,0.38,38.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,200.0,0.4,40.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,250.0,0.5,50.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,300.0,0.75,75.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,350.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,400.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,450.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,500.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,600.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,700.0,0.92,92.0
+Figure 6b,"NH3-Ar composition scan, 1400 C, 3 L/min",95% NH3,1400.0,NH3,95.0,800.0,0.92,92.0
